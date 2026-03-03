@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this work in research or policy, please cite it as below."
+type: software
+title: "Australia–SIDS Green Iron Alliance: Sovereign Resilience Debt, 200% Renewable Overbuild & 9.5× Value Creation from Australian Iron Ore"
+authors:
+  - family-names: Brandon
+    given-names: Steven
+date-released: "2026-03-03"
+version: "1.0.0"
+url: "https://github.com/stevenbrandon88/australia-sids-green-iron-alliance"
+repository-code: "https://github.com/stevenbrandon88/australia-sids-green-iron-alliance"
+license: MIT
+abstract: >
+  A complete financial model and policy framework for a proposed Australia–SIDS
+  Green Iron Alliance, in which Australian iron ore is processed into green steel
+  using near-free green hydrogen produced by Small Island Developing States (SIDS)
+  under a 200% solar overbuild strategy enabled by Sovereign Resilience Debt (SRD)
+  Australian sovereign guarantees. The model demonstrates a 9.5× revenue multiplier
+  over current raw ore exports, a 70/30 profit split between Australia and the SIDS
+  consortium, and covers 37 nations across the Pacific Islands Forum and CARICOM.
+keywords:
+  - green steel
+  - green hydrogen
+  - sovereign resilience debt
+  - small island developing states
+  - SIDS
+  - Australia
+  - iron ore
+  - direct reduced iron
+  - climate finance
+  - CBAM
+  - LSR accreditation
+  - renewable energy overbuild
+references:
+  - type: software
+    title: "Sovereign Resilience Debt — Barbados Pilot"
+    url: "https://github.com/stevenbrandon88/srd-barbados"
+    authors:
+      - family-names: Brandon
+        given-names: Steven
+  - type: software
+    title: "SRD Alliance — 42 Nation Model Set"
+    url: "https://github.com/stevenbrandon88/srd-alliance"
+    authors:
+      - family-names: Brandon
+        given-names: Steven
+  - type: software
+    title: "LSR-NCC Replication — Scientific Foundation"
+    url: "https://github.com/stevenbrandon88/LSR-NCC-Replication"
+    authors:
+      - family-names: Brandon
+        given-names: Steven
